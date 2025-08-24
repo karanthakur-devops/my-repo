@@ -1,2 +1,3 @@
 # my-repo
-this is my first git repository
+This is my first Git Repository
+Author - Karan Thakur
